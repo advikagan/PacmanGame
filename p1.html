@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAC-MAN</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="p1.css">
+    <script src="p1.js" defer></script>
+</head>
+<body>
+
+  <div class="scanlines"></div>
+  <div class="grid-bg"></div>
+
+  <div class="arcade-wrapper">
+
+    <header class="arcade-header">
+      <div class="title-glow">PAC-MAN</div>
+      <div class="tagline">Get rid of all the dots in 30 seconds</div>
+    </header>
+
+    <div class="arcade-body">
+
+      <div class="side-panel left-panel">
+        <div class="panel-label">HI-SCORE</div>
+        <div class="panel-value" id="hi-score">0</div>
+        <div class="ghost-deco">👻</div>
+        <div class="ghost-deco">👻</div>
+        <div class="ghost-deco">👻</div>
+      </div>
+
+      <div class="game-area">
+        <div class="screen-bezel">
+          <div class="screen-inner">
+            <canvas id="game"></canvas>
+            <div class="screen-reflection"></div>
+          </div>
+        </div>
+        <div class="score-row">
+          <div class="score-unit">
+            <span class="score-label">SCORE</span>
+            <span id="score" class="score-value">0</span>
+          </div>
+          <div class="score-unit">
+            <span class="score-label">TIME</span>
+            <span id="timer" class="score-value timer-value">30</span>
+          </div>
+          <div class="score-unit">
+            <span class="score-label">DOTS</span>
+            <span id="dots-left" class="score-value">—</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="side-panel right-panel">
+        <div class="panel-label">CONTROLS</div>
+        <div class="key-grid">
+          <div class="key-row">
+            <kbd>↑</kbd>
+          </div>
+          <div class="key-row">
+            <kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd>
+          </div>
+          <div class="key-desc">Move</div>
+          <div class="key-row">
+            <kbd>SPC</kbd>
+          </div>
+          <div class="key-desc">Pause</div>
+          <div class="key-row">
+            <kbd>S</kbd>
+          </div>
+          <div class="key-desc">Restart</div>
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="arcade-footer">
+      <div class="footer-dots">
+        <span>•</span><span>•</span><span>•</span><span>•</span>
+        <span>•</span><span>•</span><span>•</span><span>•</span>
+      </div>
+      <div class="footer-text">MADE BY ADVIKA</div>
+      <div class="footer-dots">
+        <span>•</span><span>•</span><span>•</span><span>•</span>
+        <span>•</span><span>•</span><span>•</span><span>•</span>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
